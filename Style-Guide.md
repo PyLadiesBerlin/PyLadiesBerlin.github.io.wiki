@@ -31,34 +31,48 @@ Medium gray goes with nothing o_O please use with moderation, just for details o
 Follow a few screen shots of the pallet and it's accessibility check. 
 
 Main Dark Pallet
+
 ![Main dark colour pallet](https://66.media.tumblr.com/41c8441a5bc2cd4bc3b61af1275a82a2/tumblr_pw0xctiMFl1qmpbemo5_1280.png) 
 
 Main Light Pallet
+
 ![Main light colour pallet](https://66.media.tumblr.com/f8ddd90b4ef84d33566fc4f855af2fce/tumblr_pw0xctiMFl1qmpbemo8_1280.png)
 
 Roses
+
 ![Roses pallet](https://66.media.tumblr.com/9613ac0288afab9c903ce1ac2ebac573/tumblr_pw0xctiMFl1qmpbemo7_1280.png)
 
 Blues
+
 ![Blues colour pallet](https://66.media.tumblr.com/3e244c74841524236f0ec37cafd48779/tumblr_pw0xctiMFl1qmpbemo1_1280.png)
 
 Yellows
+
 ![Yellows colour pallet](https://66.media.tumblr.com/9c17250412b23e7d7ca4b65726c366e2/tumblr_pw0xctiMFl1qmpbemo3_1280.png)
 
 Grays
+
 ![Grays colour pallet](https://66.media.tumblr.com/4d9bb8b3b0c9b520a0797fef7575c0e5/tumblr_pw0xctiMFl1qmpbemo4_1280.png)
 
-**Pallet combination accessibility check**
-[Main rose and with main yellow background](https://66.media.tumblr.com/ca8bbb90a75db16b017a118c8fce54d9/tumblr_pw0xmj4enF1qmpbemo1_1280.png)
 
+**Pallet combination accessibility check**
+
+Main rose and with main yellow background
+![Main rose and with main yellow background](https://66.media.tumblr.com/ca8bbb90a75db16b017a118c8fce54d9/tumblr_pw0xmj4enF1qmpbemo1_1280.png)
+
+Roses combination
 ![Roses combination](https://66.media.tumblr.com/753e138452659774a1f7c01c4553d877/tumblr_pw0xmj4enF1qmpbemo2_1280.png)
 
+Main yellow with main rose background
 ![Main yellow with main rose background](https://66.media.tumblr.com/4f6c09136e45c3d3710c556f90409be5/tumblr_pw0xmj4enF1qmpbemo3_1280.png)
 
+Light blue with main rose background
 ![Light blue with main rose background](https://66.media.tumblr.com/14f415e13c5331a068dbf3a9e21fbdba/tumblr_pw0xmj4enF1qmpbemo4_1280.png)
 
+Light rose with main rose background
 ![Light rose with main rose background](https://66.media.tumblr.com/7a05597f84aa791e1a0cf1adba6cc3e5/tumblr_pw0xmj4enF1qmpbemo5_1280.png)
 
+Light yellow with main rose background
 ![Light yellow with main rose background](https://66.media.tumblr.com/20e31de05c73adb7cba3679b41a68e4f/tumblr_pw0xmj4enF1qmpbemo6_1280.png)
 
 Light blue combination
