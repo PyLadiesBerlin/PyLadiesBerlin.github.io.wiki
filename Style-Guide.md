@@ -22,7 +22,7 @@ Dark blue: #232F40 | Light blue: #B2CCE5
 Main yellow: FFD700 | Light yellow: #FFED8C
 Dark gray: #3A3F3A | Medium gray: #818481 | Light gray: #A5A7A5
 
-Notes...
+**Notes...**
 All darks has being colour checked to match all lights. But darks cannot go with darks nor lights with lights.
 Main colour can go with any colour, BUT be aware that constrast average will be 3, the minimum acceptable. 
 All darks goes well with white, as well as all lights goes well with black. Main can go with both, better with white, but as noted before, with minimum accessibility acceptable. 
@@ -61,3 +61,14 @@ Grays
 
 ![Light yellow with main rose background](https://66.media.tumblr.com/20e31de05c73adb7cba3679b41a68e4f/tumblr_pw0xmj4enF1qmpbemo6_1280.png)
 
+Light blue combination
+![Light blue combination](https://66.media.tumblr.com/7f820438951c1354df4346ff33476767/tumblr_pw0xmj4enF1qmpbemo7_1280.png)
+
+Light yellow combination
+![Light yellow combination](https://66.media.tumblr.com/489597ed2ef6fcc5c61a53173e0bfd8d/tumblr_pw0xmj4enF1qmpbemo8_1280.png)
+
+Roses combination
+![Roses combination](https://66.media.tumblr.com/834ee1cf44505f63b8a55141a272e610/tumblr_pw0xmj4enF1qmpbemo9_1280.png)
+
+Darks combination
+![Darks combination](https://66.media.tumblr.com/a29355e9600dffe154183d8930dbac58/tumblr_pw0xmj4enF1qmpbemo10_1280.png)
