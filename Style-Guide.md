@@ -14,14 +14,24 @@ Variation and body: [Montserrat](https://fonts.google.com/specimen/Montserrat) m
 ***For more fonts usage, please select from [Badass Libre Fonts by Womxn](http://design-research.be/by-womxn/)
 
 ## Colour Pallet
-Colour pallet is based on rose PyLadies Geek logo (with a slight variation to be more accessible and have more peers). Pallet has variations with blue and yellow (following Python, but also using tones variations) and grays derived from Black Olive (as it's a bit greener and fits beautiful with roses). 
+Colour pallet is based on rose PyLadies Geek logo (with a slight variation to be more accessible, working in minumum AA standard both in white and black). Pallet has variations with blue and yellow (following Python, but also using tones variations) and grays derived. 
 Colour pallet can go for a more light deviation or more pastel, depending on situation... and also to never be bored.
 
-Main PyLadies colour *adapted  #DC0043
-Dark rose: #8C002B | Light rose: #FFD6DA
-Dark blue: #232F40 | Light blue: #B2CCE5
-Main yellow: FFD700 | Light yellow: #FFED8C
-Dark gray: #3A3F3A | Medium gray: #818481 | Light gray: #A5A7A5
+Main PyLadies colour *adapted  [#FA023C](https://www.color-hex.com/color/fa023c)<p>
+Dark rose: #8C002B | Light rose: #FFD6DA<p>
+Dark blue: #232F40 | Light blue: #B2CCE5<p>
+Main yellow: FFD700 | Light yellow: #FFED8C<p>
+Dark gray: #3A3F3A | Medium gray: #818481 | Light gray: #A5A7A5<p>
+
+About Main PyLadies Berlin colour:
+![#FA023C]
+(https://66.media.tumblr.com/9718d0ff9ec03020ffb89c9ee5890baa/tumblr_pwhfi4QGRj1qmpbemo3_1280.png)
+
+![Shades and Tints}
+(https://66.media.tumblr.com/255cc70e58e0eee67da8c76a986c2221/tumblr_pwhfi4QGRj1qmpbemo2_1280.png)
+
+![Triadic, analogous, monochromatic, complementary, black and white background]
+(https://66.media.tumblr.com/edb29d399f44dcf65606c2162f182a05/tumblr_pwhfi4QGRj1qmpbemo1_1280.png)
 
 **Notes...**
 All darks has being colour checked to match all lights. But darks cannot go with darks nor lights with lights.
