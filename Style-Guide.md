@@ -8,9 +8,10 @@ Useful tools:
 * [Tanaguru](https://contrast-finder.tanaguru.com/) helps you find a best colour match
 * [Color Safe](http://colorsafe.co/) helps you create an accessible colour pallet 
 
-## Font
-Main and headers: [Fira Sans](https://fonts.google.com/specimen/Fira+Sans)
-Variation and body: [Lato](https://fonts.google.com/specimen/Lato)
+## Fonts
+Headers: [Abhaya Libre](https://fonts.google.com/specimen/Abhaya+Libre) made by [mooniak collective](http://mooniak.com/)
+Variation and body: [Montserrat](https://fonts.google.com/specimen/Montserrat) made by [Julieta Ulanovsky](https://github.com/JulietaUla/Montserrat)
+***For more fonts usage, please select from [Badass Libre Fonts by Womxn](http://design-research.be/by-womxn/)
 
 ## Colour Pallet
 Colour pallet is based on rose PyLadies Geek logo (with a slight variation to be more accessible and have more peers). Pallet has variations with blue and yellow (following Python, but also using tones variations) and grays derived from Black Olive (as it's a bit greener and fits beautiful with roses). 
