@@ -1,6 +1,6 @@
 # You would like to support us in making this website awesome?!? :heart: :computer: :heart: 
 
-_As PyLadies organisers and volunteers, sometimes time escapes us we therefore welcome members of the community to join in all the activities including those more organisational ones. We have therefore decided to remake our website with a view of having it run as an open source project, a space for all to contribute and learn._
+_As PyLadies organisers and volunteers, sometimes time escapes us. We therefore welcome members of the community to join in all the activities including those more organisational ones. We have therefore decided to remake our website with a view of having it run as an open source project, a space for all to contribute and learn._
 
 ## Getting started guide:
 
