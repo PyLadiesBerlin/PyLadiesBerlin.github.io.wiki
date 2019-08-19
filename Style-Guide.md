@@ -31,6 +31,17 @@ About Main PyLadies Berlin colour:
 
 ![Triadic, analogous, monochromatic, complementary, black and white background](https://66.media.tumblr.com/edb29d399f44dcf65606c2162f182a05/tumblr_pwhfi4QGRj1qmpbemo1_1280.png)
 
+**Shades of Gray**
+Light gray #8B9090 3:2 (white background) | 6:4 (black background)
+Medium gray #776C7C 4:9 (white background) | 4.2 (black background)
+Dark gray #544C58 8:2 (white background only)
+
+Accessibility check (small and strong text) in different backgrounds
+![Shades of Gray with blue and red, violetish tint aimed to be a little more soft, verified for accessibility content](https://66.media.tumblr.com/fabc11a669240d0caa0e3dd0ce1f8c41/tumblr_pwhh60fvMy1qmpbemo3_1280.png)
+
+Accessibility check for the light gray in white background 
+![Light gray attends minimum accessibility with white background, good for back bagground](https://66.media.tumblr.com/8bf4eb8dda84489be1f56f19d13ab7ed/tumblr_pwhh60fvMy1qmpbemo1_1280.png)
+
 **Notes...**
 All darks has being colour checked to match all lights. But darks cannot go with darks nor lights with lights.
 Main colour can go with any colour, BUT be aware that constrast average will be 3, the minimum acceptable. 
