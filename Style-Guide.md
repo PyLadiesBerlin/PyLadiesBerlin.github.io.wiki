@@ -9,8 +9,8 @@ Useful tools:
 * [Color Safe](http://colorsafe.co/) helps you create an accessible colour pallet 
 
 ## Fonts
-Headers: [Abhaya Libre](https://fonts.google.com/specimen/Abhaya+Libre) made by [mooniak collective](http://mooniak.com/)
-Variation and body: [Montserrat](https://fonts.google.com/specimen/Montserrat) made by [Julieta Ulanovsky](https://github.com/JulietaUla/Montserrat)
+Headers: [Abhaya Libre](https://fonts.google.com/specimen/Abhaya+Libre) made by [mooniak collective](http://mooniak.com/)<p>
+Variation and body: [Montserrat](https://fonts.google.com/specimen/Montserrat) made by [Julieta Ulanovsky](https://github.com/JulietaUla/Montserrat)<p>
 ***For more fonts usage, please select from [Badass Libre Fonts by Womxn](http://design-research.be/by-womxn/)
 
 ## Colour Pallet
