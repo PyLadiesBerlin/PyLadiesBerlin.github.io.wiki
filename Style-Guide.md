@@ -24,10 +24,10 @@ Main yellow: FFD700 | Light yellow: #FFED8C<p>
 Dark gray: #3A3F3A | Medium gray: #818481 | Light gray: #A5A7A5<p>
 
 About Main PyLadies Berlin colour:
-![#FA023C]
-(https://66.media.tumblr.com/9718d0ff9ec03020ffb89c9ee5890baa/tumblr_pwhfi4QGRj1qmpbemo3_1280.png)
 
-![Shades and Tints}
+![#FA023C](https://66.media.tumblr.com/9718d0ff9ec03020ffb89c9ee5890baa/tumblr_pwhfi4QGRj1qmpbemo3_1280.png)
+
+![Shades and Tints]
 (https://66.media.tumblr.com/255cc70e58e0eee67da8c76a986c2221/tumblr_pwhfi4QGRj1qmpbemo2_1280.png)
 
 ![Triadic, analogous, monochromatic, complementary, black and white background]
