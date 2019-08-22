@@ -4,7 +4,9 @@ _As PyLadies organisers and volunteers, sometimes time escapes us. We therefore 
 
 ## Getting started guide:
 
-* If you are interested in getting involved you can checkout **open issues** on the project [here](https://github.com/PyLadiesBerlin/website/projects/1)
+* If you are interested in getting involved you can checkout **open issues** on the project [here](https://github.com/PyLadiesBerlin/website/issues)
+
+* Please document your progress using our [project board](https://github.com/PyLadiesBerlin/website/projects/) issues will move automatically across the board according to their github status, you can add comments or ask for support on the issue.
 
 * Be sure to checkout our [style guide](https://github.com/PyLadiesBerlin/website/wiki/Style-Guide) :art:  when tackling front end tasks as that is our source of truth for acceptance criteria regarding styling.
 
